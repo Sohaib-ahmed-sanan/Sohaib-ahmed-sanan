@@ -1,21 +1,78 @@
-# 💫 About Me:
-- 👋 Hi, I’m @Sohaib-ahmed-sanan
-- 👀 I’m interested in Data science data management and app development
-- 🌱 In the field of technology everyone need to upgrade his skills. So as I, Currently i'm  working on Android/IOS apps development via flutter. 
-- 💞️ I’m looking to collaborate on projects as a backend developer.
-- 📫 You can reach me out on LinkedIn Email and on GitHub.
+<img src="assets/hero.svg" width="100%" alt="Sohaib Ahmed Sanan, backend developer in Karachi. Laravel APIs, Flutter apps.">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sohaib_ahmd_sanan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sohaib ahmed sanan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sohaibahmedsanan448@gmail.com) 
+<p align="center">
+  <a href="mailto:sohaibahmedsanan448@gmail.com"><img src="https://img.shields.io/badge/Email_me-FF2D20?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/sohaib_ahmed_sanan/"><img src="https://img.shields.io/badge/Instagram-0D1526?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/Sohaib-ahmed-sanan?tab=repositories"><img src="https://img.shields.io/badge/My_repositories-0D1526?style=for-the-badge&logo=github&logoColor=white" alt="My repositories"></a>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sohaib-ahmed-sanan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Sohaib-ahmed-sanan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sohaib-ahmed-sanan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Hi, I'm Sohaib
 
----
-[![](https://visitcount.itsvg.in/api?id=Sohaib-ahmed-sanan&icon=0&color=0)](https://visitcount.itsvg.in)
+I'm a backend developer who likes building unique, scalable solutions. I've worked on courier systems and LMS platforms, mostly with PHP and Laravel.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Working on now:** Android and iOS apps with Flutter
+- **Interested in:** data science and data management
+- **Open to:** collaborating on projects as a backend developer
+
+## What I work with
+
+<sub>Click a group to open or close it.</sub>
+
+<details open>
+<summary><b>Backend</b></summary>
+<br>
+
+![PHP](https://img.shields.io/badge/PHP-0D1526?style=for-the-badge&logo=php&logoColor=9AA0E0)
+![Laravel](https://img.shields.io/badge/Laravel-0D1526?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![Livewire](https://img.shields.io/badge/Livewire-0D1526?style=for-the-badge&logo=livewire&logoColor=FB70A9)
+![Node.js](https://img.shields.io/badge/Node.js-0D1526?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Nodemon](https://img.shields.io/badge/Nodemon-0D1526?style=for-the-badge&logo=nodemon&logoColor=76D04B)
+
+</details>
+
+<details>
+<summary><b>Mobile and frontend</b></summary>
+<br>
+
+![Flutter](https://img.shields.io/badge/Flutter-0D1526?style=for-the-badge&logo=flutter&logoColor=54C5F8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1526?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-0D1526?style=for-the-badge&logo=html5&logoColor=E34F26)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1526?style=for-the-badge&logo=bootstrap&logoColor=A56EFF)
+
+</details>
+
+<details>
+<summary><b>Databases</b></summary>
+<br>
+
+![MySQL](https://img.shields.io/badge/MySQL-0D1526?style=for-the-badge&logo=mysql&logoColor=6FA8D6)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1526?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![SQLite](https://img.shields.io/badge/SQLite-0D1526?style=for-the-badge&logo=sqlite&logoColor=7FB7E0)
+![Firebase](https://img.shields.io/badge/Firebase-0D1526?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+
+</details>
+
+<details>
+<summary><b>Servers, APIs and tools</b></summary>
+<br>
+
+![AWS](https://img.shields.io/badge/AWS-0D1526?style=for-the-badge)
+![Nginx](https://img.shields.io/badge/Nginx-0D1526?style=for-the-badge&logo=nginx&logoColor=009639)
+![Apache](https://img.shields.io/badge/Apache-0D1526?style=for-the-badge&logo=apache&logoColor=E0455A)
+![Netlify](https://img.shields.io/badge/Netlify-0D1526?style=for-the-badge&logo=netlify&logoColor=00C7B7)
+![Postman](https://img.shields.io/badge/Postman-0D1526?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Swagger](https://img.shields.io/badge/Swagger-0D1526?style=for-the-badge&logo=swagger&logoColor=85EA2D)
+![Twilio](https://img.shields.io/badge/Twilio-0D1526?style=for-the-badge)
+![Meta](https://img.shields.io/badge/Meta-0D1526?style=for-the-badge&logo=meta&logoColor=4A9BFF)
+
+</details>
+
+## My GitHub activity
+
+<img src="https://raw.githubusercontent.com/Sohaib-ahmed-sanan/Sohaib-ahmed-sanan/output/stats.svg" width="100%" alt="Contributions, longest streak, public repositories and top languages">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sohaib-ahmed-sanan/Sohaib-ahmed-sanan/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sohaib-ahmed-sanan/Sohaib-ahmed-sanan/output/snake.svg" width="100%" alt="A snake moving through my contribution graph">
+</picture>
