@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-labelledby="t d">
   <title id="t">Sohaib Ahmed Sanan, backend developer</title>
-  <desc id="d">A request travels from a Flutter app through Nginx and Laravel to MySQL, and back.</desc>
+  <desc id="d">A request travels from a Client Apps through API's to AI Bots and Databases, and back.</desc>
   <style>
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     .name { font-size: 46px; font-weight: 700; fill: #F2F5F9; letter-spacing: -1px; }
@@ -37,7 +37,7 @@
   </style>
   <rect width="840" height="300" rx="14" fill="#0D1526"/>
   <text x="40" y="86" class="name">Sohaib Ahmed Sanan</text>
-  <text x="40" y="124" class="role">Backend developer in Karachi. Laravel APIs, Flutter apps.</text>
+  <text x="40" y="124" class="role">Backend developer. APIs, Databases , AI Automations and more.</text>
   <path class="wire" d="M115 215H725"/>
   <circle class="go" cx="115" cy="215" r="6"/>
   <circle class="back" cx="115" cy="215" r="6"/>
