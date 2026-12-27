@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-labelledby="t d">
+  <title id="t">Sohaib Ahmed Sanan, backend developer</title>
+  <desc id="d">A request travels from a Flutter app through Nginx and Laravel to MySQL, and back.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .name { font-size: 46px; font-weight: 700; fill: #F2F5F9; letter-spacing: -1px; }
+    .role { font-size: 21px; fill: #A9B6C9; }
+    .node { fill: #16213A; stroke: #2C3B5A; stroke-width: 1.5; }
+    .label { font-size: 18px; font-weight: 600; fill: #F2F5F9; text-anchor: middle; }
+    .wire { stroke: #2C3B5A; stroke-width: 2; }
+    .go, .back { animation: 6s linear infinite; }
+    .go { fill: #54C5F8; animation-name: go; }
+    .back { fill: #FF5A4F; opacity: 0; animation-name: back; }
+    .n1 { animation: pulse 6s infinite 0s; }
+    .n2 { animation: pulse 6s infinite .8s; }
+    .n3 { animation: pulse 6s infinite 1.6s; }
+    .n4 { animation: pulse 6s infinite 2.5s; }
+    @keyframes go {
+      0% { transform: translateX(0); opacity: 1; }
+      42% { transform: translateX(610px); opacity: 1; }
+      43%, 100% { transform: translateX(610px); opacity: 0; }
+    }
+    @keyframes back {
+      0%, 49% { transform: translateX(610px); opacity: 0; }
+      50% { transform: translateX(610px); opacity: 1; }
+      92% { transform: translateX(0); opacity: 1; }
+      93%, 100% { transform: translateX(0); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { stroke: #2C3B5A; }
+      4% { stroke: #54C5F8; }
+      14% { stroke: #2C3B5A; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .go, .back, .node { animation: none; }
+    }
+  </style>
+  <rect width="840" height="300" rx="14" fill="#0D1526"/>
+  <text x="40" y="86" class="name">Sohaib Ahmed Sanan</text>
+  <text x="40" y="124" class="role">Backend developer in Karachi. Laravel APIs, Flutter apps.</text>
+  <path class="wire" d="M115 215H725"/>
+  <circle class="go" cx="115" cy="215" r="6"/>
+  <circle class="back" cx="115" cy="215" r="6"/>
+  <rect class="node n1" x="40" y="185" width="150" height="60" rx="8"/>
+  <rect class="node n2" x="243" y="185" width="150" height="60" rx="8"/>
+  <rect class="node n3" x="447" y="185" width="150" height="60" rx="8"/>
+  <rect class="node n4" x="650" y="185" width="150" height="60" rx="8"/>
+  <text class="label" x="115" y="221">Flutter app</text>
+  <text class="label" x="318" y="221">Nginx</text>
+  <text class="label" x="522" y="221">Laravel API</text>
+  <text class="label" x="725" y="221">MySQL</text>
+</svg>
