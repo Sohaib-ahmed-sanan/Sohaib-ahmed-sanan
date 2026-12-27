@@ -2,14 +2,18 @@
 
 <p align="center">
   <a href="mailto:sohaibahmedsanan448@gmail.com"><img src="https://img.shields.io/badge/Email_me-FF2D20?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/sohaib-ahmed-sanan-0379b624a/"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/sohaib_ahmed_sanan/"><img src="https://img.shields.io/badge/Instagram-0D1526?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://github.com/Sohaib-ahmed-sanan?tab=repositories"><img src="https://img.shields.io/badge/My_repositories-0D1526?style=for-the-badge&logo=github&logoColor=white" alt="My repositories"></a>
 </p>
 
 ## Hi, I'm Sohaib
 
-I'm a backend developer who likes building unique, scalable solutions. I've worked on courier systems and LMS platforms, mostly with PHP and Laravel.
+I'm a Backend Developer focused on building scalable, reliable, and high-performance applications. I've worked across a wide range of domains, including courier and logistics systems, LMS platforms, inventory management, booking systems, mobile app backends, and real-time monitoring dashboards.
+
+My primary stack is **Laravel, PHP, Node.js, and MySQL**. I also build AI-powered solutions, including **AI chatbots, RAG-based systems, and intelligent automation**, integrating modern AI capabilities into practical business applications.
+
+I enjoy solving complex backend challenges, designing efficient APIs, and turning ideas into production-ready software.
 
 - **Working on now:** Android and iOS apps with Flutter
 - **Interested in:** data science and data management
